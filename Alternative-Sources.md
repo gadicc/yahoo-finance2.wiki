@@ -2,7 +2,7 @@ Since this is an unofficial, community project and we (and especially Yahoo) don
 
 For now, we just reference past suggestions by our users.  Please feel welcome to improve this page with more information, pros/cons and comparisons with Yahoo, your experiences with these companies, etc.
 
-Mentioned on Mar 27, 2021 by roblav96 (a node-yahoo-finance contributor):
+**Mentioned on Mar 27, 2021 by roblav96 (a node-yahoo-finance contributor):**
 
 > [Webull](https://www.webull.com/) provides the best scrapable market data, but they make you work for it. lol Start by exploring the network traffic of https://app.webull.com/ using your web browser's network debug tools.
 
@@ -19,13 +19,13 @@ Mentioned on Mar 27, 2021 by roblav96 (a node-yahoo-finance contributor):
 >
 > curl 'https://quoteapi.webull.com/api/quote/tickerRealTimes/full?tickerIds=925334567,925353501,913255891'
 
-Mentioned on Jul 13, 2019 by ChristianTreo in [node-yahoo-finance#54](https://github.com/pilwon/node-yahoo-finance/issues/54):
+**Mentioned on Jul 13, 2019 by ChristianTreo in [node-yahoo-finance#54](https://github.com/pilwon/node-yahoo-finance/issues/54):**
 
 > > Any recommendation for Euro stocks?
 >
 > Euronext
 
-Mentioned on Jan 18, 2018 by usuarionuevor in [node-yahoo-finance#54](https://github.com/pilwon/node-yahoo-finance/issues/54):
+**Mentioned on Jan 18, 2018 by usuarionuevor in [node-yahoo-finance#54](https://github.com/pilwon/node-yahoo-finance/issues/54):**
 
 > IEX API: https://iextrading.com/developer
 >
